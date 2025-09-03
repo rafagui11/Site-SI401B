@@ -1,0 +1,219 @@
+
+
+/*Background*/
+/* Cabeçalho com Título e Botão Home */
+.cabecalho {
+    display: flex;
+    align-items: center;     /* Alinha os itens verticalmente */
+    justify-content: center; /* Centraliza o conteúdo horizontalmente por padrão */
+    padding: 10px 20px;      /* Adiciona um espaçamento interno */
+    position: relative;      /* Permite posicionar o botão de forma absoluta em relação a este container */
+}
+
+.cabecalho h1 {
+    font-family: sans-serif;
+    margin: 0; /* Remove margens padrão do h1 */
+    color: black;
+}
+
+.home-button {
+    position: absolute; /* Posicionamento absoluto em relação ao .cabecalho */
+    left: 20px;         /* Distância da borda esquerda */
+}
+
+.home-button img {
+    width: 40px;
+    display: block;
+}
+
+/*Conteúdo index*/
+.conteudo_home p, h2{
+    text-align:center;
+    font-family: sans-serif;
+    padding: 0px;
+    margin: 10px;
+}
+
+/*Menu e configurações*/
+.menu{
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.menu li a:hover{ /*hover = quando o usuário interagir com o layout*/
+    background:#012626;
+    color:#fff;
+    text-shadow:0px 0px 5px #fff;
+}
+.menu li a{
+    display: block;
+    text-decoration: none;
+    padding: 16px;
+    color: #fff;
+}
+
+.menu li{
+    display: inline-block;
+    list-style: none;
+}
+
+.menu ul{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0;
+    margin-bottom: 50px;
+}
+.menu nav{
+    background-color: #0C6767;
+}
+
+.sub-nav{
+    display: none; /* Esconde o sub-menu por padrão */
+    position: absolute;
+    background-color: #f9f9f9;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1; /* Garante que o sub-menu fique por cima */
+}
+.menu li:hover .sub-nav {
+    display: block;
+    background-color: #0C6767;
+    width: 7%;
+}
+
+img{
+    width: 30vh;
+    padding: 5px;
+    margin-bottom: 1%;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+
+
+/*Conteúdo Plano Disciplina*/
+.conteudo_historia{
+    font-family: sans-serif;
+    font-size: 90%;
+    text-align: justify;
+}
+.conteudo_historia table, tr, th, td{
+    border-collapse: separate;
+    width: 1000px;
+    border-spacing: 90px 10px;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 2%;
+    line-height: 1.5;
+    border-style:groove;
+}
+
+/*Atividades*/
+
+.pdf{
+    
+    display: flex;
+    justify-content: center; /* centraliza na horizontal */
+    gap: 20px;               /* espaçamento entre os pdfs */
+    flex-wrap: wrap;         /* quebra linha se faltar espaço */
+    margin: 30px auto;       /* centraliza o container e dá margem */
+    margin-bottom: 300px;
+}
+
+.pdf a{
+    text-decoration: none;
+    font-family: sans-serif;
+    color: black;
+}
+
+.pdf-card { 
+    display:inline-flex; 
+    align-items:center; 
+    gap:.6rem; 
+    text-decoration:none; 
+    padding:.6rem .9rem; 
+    border:1px solid #ddd; 
+    border-radius:.6rem; 
+    text-decoration: none;
+}
+.pdf-card img { 
+    width:48px; 
+    height:auto; 
+    display:block; 
+}
+
+/*Referências*/
+
+.references_basic{
+    text-align: center;
+    font-family: sans-serif;
+    margin: 10px;
+    padding: 5px;
+    font-size: 12px;
+}
+.references_basic a{
+    text-decoration: none;
+}
+
+.references_complementar{
+    text-align: center;
+    font-family: sans-serif;
+    margin: 10px;
+    padding: 5px;
+    font-size: 12px;
+}
+
+.references_complementar a{
+    text-decoration: none;
+}
+
+.ebooks{
+    text-align: center;
+    font-family: sans-serif;
+    margin: 10px;
+    padding: 5px;
+    font-size: 12px;
+}
+
+.ebooks a{
+    text-decoration: none;
+}
+
+/*Body History*/
+.body-history{
+    font-family: sans-serif;
+    text-align: justify;
+    font-size: 15px;
+    line-height: 2.0;
+    margin-left: 150px;
+    margin-right: 150px;
+    margin-bottom: 40px;
+    display:flex;
+}
+/*--- FIM CONFIG MENU ---*/
+
+/*footer*/
+
+footer{
+    background-color: #0C6767;
+    color: #fff;
+    font-family: sans-serif;
+    margin:auto;
+    padding: 1px;
+    text-align: center;
+}
+
+.git{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+    font-size: 20px;
+}
+
+.imggit, .linkedinimg{
+    width: 7vh;
+    display:inline;
+}
